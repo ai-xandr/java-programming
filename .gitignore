@@ -297,3 +297,7 @@ $RECYCLE.BIN/
 lections/
 **.idea
 *.iml
+
+# Lab build output and local database
+bin/
+data/
